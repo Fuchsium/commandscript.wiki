@@ -1,3 +1,3 @@
-# Table of contents
-## [Home](Home)
-## [Syntax](Syntax)
+## Table of contents
+### [Home](Home)
+### [Syntax](Syntax)
