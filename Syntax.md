@@ -42,7 +42,19 @@ Becomes...
 ```cs
 disp 5
 ```
-This is then sent to the command runner, where it is processed based of the standard library. We then get the following output:
+This is then sent to the command runner, where it is processed based on the standard library. We then get the following output:
 ```
 5
+```
+
+### Strings
+Strings are used when you want to pass an argument to a command that contains whitespace. Any whitespace put inside a string will be ignored by the parser.<br/>
+Strings are made by putting text between single quotes. **Double quotes do not work.**<br/>
+This will execute fine:
+```cs
+disp 'To be, or not to be, that is the question'
+```
+But this won't:
+```cs
+disp To be, or not to be, that is the question
 ```
